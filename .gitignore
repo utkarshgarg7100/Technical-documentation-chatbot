@@ -1,0 +1,6 @@
+.env
+.vscode
+vector_db/*
+!vector_db/.gitkeep
+documents/*
+!documents/.gitkeep
